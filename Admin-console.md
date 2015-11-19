@@ -12,7 +12,7 @@ _example: http://localhost:8180/ldapadmin/98192574-18d0-1035-8e10-c310a114ab8f/e
 * Response type : JSON 
 
 Response format : 
-
+```json
     [{"id":2,
       "body":"Hello !",
       "subject":"Hello",
@@ -26,6 +26,7 @@ Response format :
       "recipient":"98192574-18d0-1035-8e10-c310a114ab8f",
       "sender":"71274974-154a-4585-8540-c12587414ab8f"}
      ]
+```
 
 
 ### email sending webservice
