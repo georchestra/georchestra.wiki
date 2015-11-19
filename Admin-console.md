@@ -26,3 +26,17 @@ Response format :
       "recipient":"98192574-18d0-1035-8e10-c310a114ab8f",
       "sender":"71274974-154a-4585-8540-c12587414ab8f"}
      ]
+
+
+### email sending webservice
+This service use POST request on following URL : 
+* URL : /ldapadmin/{recipient Ldap UUID}/sendEmail 
+
+_example :  http://localhost:8180/ldapadmin/98192574-18d0-1035-8e10-c310a114ab8f/sendEmail_
+
+This service needs following parameters :
+* subject : email subject
+* content : content of email
+* attachments[] : Array of attachments numeric identifier
+
+This service will respond with HTTP 200 code and "Ok :" followed by new email identifier
