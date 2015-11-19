@@ -1,5 +1,13 @@
 # Technical specification of webservices in admin console
 
+## Service list
+
+* Email list : /ldapadmin/{recipient Ldap UUID}/emails *implemented*
+* Send an email : /ldapadmin/{recipient Ldap UUID}/sendEmail *implemented*
+* Template list : *Not specified*
+* Attachments list : *Not specified*
+* Maybe we also need a service to convert Ldap name (uid=testadmin,ou=users,dc=georchestra,dc=org) to entryUUID (98192574-18d0-1035-8e10-c310a114ab8f) *Not specified*
+
 ## Emails management
 
 We have several webservices in order to manage emails :
