@@ -22,18 +22,42 @@ _example: http://localhost:8180/ldapadmin/98192574-18d0-1035-8e10-c310a114ab8f/e
 Response format : 
 ```json
     {"emails":
-      [{"id":2,
-        "body":"Hello !",
-        "subject":"Hello",
-        "attachments":[],
-        "recipient":"98192574-18d0-1035-8e10-c310a114ab8f",
-        "sender":"71274974-154a-4585-8540-c12587414ab8f"},
-       {"id":3,
-        "body":"New features list ...",
-        "subject":"New feature",
-        "attachments":[{"id":14,"name":"Admin.pdf"},{"id":18,"name":"Licence.txt"}],
-        "recipient":"98192574-18d0-1035-8e10-c310a114ab8f",
-        "sender":"71274974-154a-4585-8540-c12587414ab8f"}
+      [{
+        "sender": "98192574-18d0-1035-8e10-c310a114ab8f",
+        "id": 51,
+        "body": "qsdfqsdfqsf",
+        "subject": "Hello",
+        "attachments": [
+            {
+                "id": 42,
+                "name": "intelij.jpeg",
+                "mimeType": "image/jpeg",
+                "size": 30218
+            },
+            {
+                "id": 43,
+                "name": "intelij.jpeg",
+                "mimeType": "image/jpeg",
+                "size": 30218
+            }
+        ],
+        "date": "2015-11-23 16:40:22.957",
+        "recipient": "9818af68-18d0-1035-8e0e-c310a114ab8f"
+    },
+       {
+        "sender": "98192574-18d0-1035-8e10-c310a114ab8f",
+        "id": 52,
+        "body": "Hello ça va ?",
+        "subject": "Hi men :!",
+        "attachments": [{
+            "id": 44,
+            "name": "intelij.jpeg",
+            "mimeType": "image/jpeg",
+            "size": 30218
+        }],
+        "date": "2015-11-23 16:44:18.543",
+        "recipient": "9818af68-18d0-1035-8e0e-c310a114ab8f"
+    }
        ]
     }
 ```
@@ -63,9 +87,11 @@ Response format :
 ```json
     {"attachments":
       [{"id":2,
-        "name":"Licence.pdf"},
+        "name":"Licence.pdf",
+        "mimeType": "application/pdf"},
        {"id":3,
-        "name":"Admin.pdf"}
+        "name":"Admin.pdf",
+        "mimeType": "image/jpeg"}
        ]
     }
 ```
