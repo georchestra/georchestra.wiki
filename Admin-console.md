@@ -42,8 +42,7 @@ Response format :
             }
         ],
         "date": "2015-11-23 16:40:22.957",
-        "recipient": "9818af68-18d0-1035-8e0e-c310a114ab8f"
-    },
+        "recipient": "9818af68-18d0-1035-8e0e-c310a114ab8f"},
        {
         "sender": "98192574-18d0-1035-8e10-c310a114ab8f",
         "id": 52,
@@ -56,8 +55,7 @@ Response format :
             "size": 30218
         }],
         "date": "2015-11-23 16:44:18.543",
-        "recipient": "9818af68-18d0-1035-8e0e-c310a114ab8f"
-    }
+        "recipient": "9818af68-18d0-1035-8e0e-c310a114ab8f"}
        ]
     }
 ```
