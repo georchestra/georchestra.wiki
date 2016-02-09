@@ -34,4 +34,16 @@ This webservice return usage of each layer sorted by usage. This webservice can 
     * `count` : access count to service
     * `layer` : name of layer
 
+# Distinct users
+This webservice return distinct users that used services. This can be filtered to one group.
 
+* URL : `/analytics/distinctUsers`
+* Method : POST
+* Parameter : JSON with following keys :
+  * `group` : optional group to filter with
+  * `startDate` : start date of statistics
+  * `endDate` : end date of statistics
+
+This webservice can also be called with only required parameters : `startDate` and `endDate`
+* Response format : JSON with following keys :
+  * `results` : array of JSON with users
