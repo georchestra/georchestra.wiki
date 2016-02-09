@@ -15,3 +15,23 @@ This webservice return combined requests count for one user or group or globally
   * `results` : array of JSON with following keys :
     * `count` : access count to service
     * `date` : date of access
+
+# Layers Usage
+This webservice return usage of each layer sorted by usage. This webservice can be filtered by user or group. It can also be limited to `n` most used layers.
+
+* URL : `/analytics/layersUsage`
+* Method : POST
+* Parameter : JSON with following keys :
+  * `user` : optional user to filter with
+  * `group` : optional group to filter with
+  * `limit` : optional limit results count
+  * `startDate` : start date of statistics
+  * `endDate` : end date of statistics
+
+`user` and `group` parameters cannot be specified at the same time. This webservice can also be called with only required parameters : `startDate` and `endDate`
+* Response format : JSON with following key :
+  * `results` : array of JSON with following keys :
+    * `count` : access count to service
+    * `layer` : name of layer
+
+
