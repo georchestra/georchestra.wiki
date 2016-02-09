@@ -1,7 +1,7 @@
 # Combined requests
 This webservice return combined requests count for one user or group or globally.
 
-* URL : `/analytics/combinedRequests`
+* URL : `/analytics/ws/combinedRequests`
 * Method : POST
 * Parameter : JSON with following keys :
   * `user` : optional user to filter with
@@ -19,7 +19,7 @@ This webservice return combined requests count for one user or group or globally
 # Layers Usage
 This webservice return usage of each layer sorted by usage. This webservice can be filtered by user or group. It can also be limited to `n` most used layers.
 
-* URL : `/analytics/layersUsage`
+* URL : `/analytics/ws/layersUsage`
 * Method : POST
 * Parameter : JSON with following keys :
   * `user` : optional user to filter with
@@ -37,7 +37,7 @@ This webservice return usage of each layer sorted by usage. This webservice can 
 # Distinct users
 This webservice return distinct users that used services. This can be filtered to one group.
 
-* URL : `/analytics/distinctUsers`
+* URL : `/analytics/ws/distinctUsers`
 * Method : POST
 * Parameter : JSON with following keys :
   * `group` : optional group to filter with
