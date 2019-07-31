@@ -22,4 +22,13 @@ Current alternatives to GeoServer scaling out exist that are much better than th
 
 For instance, the current JMS Clustering extension plus docker uses ActiveMQ as MOM and JMS for IPC has proven prefect for HA deployments, supporting scaling out/down with no downtime.
 
-### Replace 
+### Muti-stage docker builds
+
+When developing it's often needed to run several build-test cycles that include building docker images, and some of them take time.
+Multistage builds can:
+- reduce image sizes
+- split the build into different stages that are re-used when they didn't change, reducing build time
+
+
+
+
