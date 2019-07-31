@@ -18,4 +18,8 @@ It'd be so much easier if each project's had a well defined API, say in OpenAPI 
 
 ### GeoServer clustering/(auto)scaling
 
+Current alternatives to GeoServer scaling out exist that are much better than the traditional approach of having a single master-multiple slaves behind a load balancer, sharing a data directory, and having to reload the full configuration on the slaves upon configuration changes.
+
+For instance, the current JMS Clustering extension plus docker uses ActiveMQ as MOM and JMS for IPC has proven prefect for HA deployments, supporting scaling out/down with no downtime.
+
 ### Replace 
