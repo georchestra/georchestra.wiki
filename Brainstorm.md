@@ -28,6 +28,7 @@ When developing it's often needed to run several build-test cycles that include 
 Multistage builds can:
 - reduce image sizes
 - split the build into different stages that are re-used when they didn't change, reducing build time
+- reduce attack surface
 
 
 
