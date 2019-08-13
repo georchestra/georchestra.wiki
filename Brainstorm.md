@@ -32,4 +32,18 @@ Multistage builds can:
 
 
 
+### Deprecate OGC server statistics
 
+There are flows with OGC server statistics :
+
+* First, timestamp are stored without timestamps;
+* We use `varchar` instead of text which is slower;
+* SQL query are not optimized, we make heavy use of `OFFSET` which is a performance killer;
+* Storing millions of unstructured text into PostgreSQL is maybe not the best idea;
+* Using table inheritance is slow and we should use actual mechanism introduced in postgresql 9.6, 10 and 11 to deals with partitions;
+ 
+We should refactor OGC server statistics:
+
+* make efficient sql query
+* parse the data and store stuff in json
+* allow to store the logs in a proper timeserie database (or cassandra, or elasticsearch)
