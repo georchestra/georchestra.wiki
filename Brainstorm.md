@@ -16,6 +16,8 @@ It'd be so much easier if each project's had a well defined API, say in OpenAPI 
 - Code generation of server stubs and fully functional client libraries in any required programming language.
 - The ability to consciously evolve and version APIs
 
+We should also remove those JSPs ...
+
 ### GeoServer clustering/(auto)scaling
 
 Current alternatives to GeoServer scaling out exist that are much better than the traditional approach of having a single master-multiple slaves behind a load balancer, sharing a data directory, and having to reload the full configuration on the slaves upon configuration changes.
