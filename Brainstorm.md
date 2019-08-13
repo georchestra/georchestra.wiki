@@ -50,6 +50,11 @@ We should refactor OGC server statistics:
 * parse the data and store stuff in json
 * allow to store the logs in a proper timeserie database (or cassandra, or elasticsearch)
 
+## Tests
 ### Integration Tests
 
 I think we should generalize integration tests, as was done for the console webapp with [#2403](https://github.com/georchestra/georchestra/issues/2403), so we are more confident when merging stuff like dependabot-generated PRs (see also [#2211](https://github.com/georchestra/georchestra/issues/2211)). 
+
+### BDD
+
+We should have [Cucumber and gherkins](https://cucumber.io/) test. Scenario could easily be reviewed by non tech person that pay for a feature or simply contribute to the project. It also help psc member to get the big picture of a feature just by reading the gherkins files.
