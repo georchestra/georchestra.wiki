@@ -47,3 +47,7 @@ We should refactor OGC server statistics:
 * make efficient sql query
 * parse the data and store stuff in json
 * allow to store the logs in a proper timeserie database (or cassandra, or elasticsearch)
+
+### Integration Tests
+
+I think we should generalize integration tests, as was done for the console webapp with #2403, so we are more confident when merging stuff like dependabot-generated PRs.
