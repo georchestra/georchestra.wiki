@@ -50,4 +50,4 @@ We should refactor OGC server statistics:
 
 ### Integration Tests
 
-I think we should generalize integration tests, as was done for the console webapp with #2403, so we are more confident when merging stuff like dependabot-generated PRs.
+I think we should generalize integration tests, as was done for the console webapp with #2403, so we are more confident when merging stuff like dependabot-generated PRs (see also #2211).
