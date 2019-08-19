@@ -50,6 +50,14 @@ We should refactor OGC server statistics:
 * parse the data and store stuff in json
 * allow to store the logs in a proper timeserie database (or cassandra, or elasticsearch)
 
+### Automatically cascade merge branches
+
+I did not find any suitable app on [github marketplace](https://github.com/marketplace) so I propose we develop a custom bot using eg [probot](https://probot.github.io/) to:
+ * automatically merge [georchestra/datadir](https://github.com/georchestra/datadir/) branches when there's no conflict, eg: `18.06` into `19.04` into `master` + `18.06` into `docker-18.06` + `19.04` into `docker-19.04` + `master` into `docker-master` + `docker-18.06` into `docker-19.04` into `docker-master`.
+ * automatically merge [georchestra/geonetwork](https://github.com/georchestra/geonetwork) branches
+ * automatically update geonetwork submodule in [georchestra/georchestra](https://github.com/georchestra/georchestra)
+ * automatically merge [georchestra/georchestra](https://github.com/georchestra/georchestra) branches, eg `18.06` into `19.04` into `master`
+
 ## Tests
 ### Integration Tests
 
