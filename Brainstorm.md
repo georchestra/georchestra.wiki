@@ -61,6 +61,10 @@ I did not find any suitable app on [github marketplace](https://github.com/marke
  * automatically merge [georchestra/georchestra](https://github.com/georchestra/georchestra) branches, eg `18.06` into `19.04` into `master`
  * make [georchestra/docker](https://github.com/georchestra/docker) configuration submodule always in sync with upstream branches.
 
+### OpenID Connect
+
+What can be done with OAuth / OpenIDC / FranceConnect wrt to CAS/SP/LDAP ?
+
 ## Tests
 ### Integration Tests
 
