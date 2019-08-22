@@ -7,6 +7,10 @@ Resolution: fixed by PR [#2676](https://github.com/georchestra/georchestra/pull/
 
 I _think_ the only thing precluding us from removing the geotools 9.2 submodule used by extractorapp is that it uses the `MIFDataStore` that's gone in newer versions. Yet having the whole gt codebase as a submodule for such an old version of the library (2013-05-15) resonates as a maintenance nightmare. 
 
+### Check Java 11 compatibility
+
+See also https://github.com/georchestra/georchestra/issues/2489
+
 ### Well defined and versioned REST APIs
 
 It is hard to realize what the APIs are on each webapp project. A newcomer to the project finds it hard to see the whole picture and often looking for usages of `@Controller` and related annotations to figure out what each thing does.
